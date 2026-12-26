@@ -590,3 +590,14 @@
   - Bumped `css/train.css?v=8`.
 - **`css/train.css`:**
   - Added `.intro-tagline` (`font-size: 0.95rem; color: rgba(241, 245, 249, 0.85); margin-top: -0.35rem; line-height: 1.35;`).
+
+---
+
+## Background Readability Polish (`?v=9`)
+
+### Files Changed
+- **`css/train.css`:**
+  - Lowered light-mode `.bg-video` opacity to `0.55` and set `.bg-scrim` to `rgba(247, 248, 251, 0.45)`.
+  - Added high-opacity `body.quick-view .bg-scrim` (`rgba(248, 250, 252, 0.92)` in light mode, `rgba(11, 15, 26, 0.92)` in dark mode) and frosted card surface on `body.quick-view .about-copy` (`rgba(255, 255, 255, 0.88)` / `rgba(18, 23, 41, 0.88)` + `blur(10px)`).
+- **`index.html`:**
+  - Bumped `css/train.css?v=9`.

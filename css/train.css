@@ -56,7 +56,7 @@ html[data-theme="dark"] #themeToggle .icon-moon{
   width:100%;
   height:100%;
   object-fit:cover;
-  opacity:1;
+  opacity:0.55;
   pointer-events:none;
   z-index:0;
   transition:opacity 0.3s ease;
@@ -72,11 +72,19 @@ html[data-theme="dark"] .bg-video{
   inset:0;
   pointer-events:none;
   z-index:0;
-  background:rgba(247, 248, 251, 0.22);
+  background:rgba(247, 248, 251, 0.45);
   transition:background 0.3s ease;
 }
 html[data-theme="dark"] .bg-scrim{
   background:rgba(11, 15, 26, 0.45);
+}
+body.quick-view .bg-scrim{
+  background:rgba(248, 250, 252, 0.92);
+  backdrop-filter:blur(4px);
+  -webkit-backdrop-filter:blur(4px);
+}
+html[data-theme="dark"] body.quick-view .bg-scrim{
+  background:rgba(11, 15, 26, 0.92);
 }
 body.bg-video-fallback .bg-scrim{
   background:radial-gradient(circle at 50% 45%, var(--accent-soft) 0%, var(--bg) 72%);
@@ -949,6 +957,17 @@ body.quick-view .hero.station{
   flex-direction:column;
   align-items:stretch;
   justify-content:center;
+}
+body.quick-view .about-copy{
+  background:rgba(255, 255, 255, 0.88);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.5rem;
+}
+html[data-theme="dark"] body.quick-view .about-copy{
+  background:rgba(18, 23, 41, 0.88);
 }
 
 /* ---------- REDUCED MOTION ---------- */
