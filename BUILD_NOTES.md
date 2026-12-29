@@ -613,3 +613,17 @@
   - Inside `@media (max-width: 640px)`: applied `padding: 10px 4vw;` to `#navbar` in both normal and Quick View modes and set `flex-shrink: 0;` on `.nav-right`.
   - Section links (`01`–`06`) and `Quick View: On / Off` (`#drawerQuickViewBtn`) remain accessible inside `#menuDrawer` (`☰`).
 - **`index.html`:** Bumped `css/style.css?v=10` and `css/train.css?v=10`.
+
+---
+
+## Mobile Header Spacing, Quick View Top Gap & `profile.png` (`?v=11`)
+
+### Files Changed
+- **`index.html`:**
+  - Updated `og:image`, `twitter:image`, and profile `<img>` to `assets/profile.png?v=11`.
+  - Bumped `css/style.css?v=11` and `css/train.css?v=11`.
+- **`css/style.css`:**
+  - Updated `.profile-card .photo-wrap img` to `object-fit: cover; object-position: top center;`.
+- **`css/train.css`:**
+  - Inside `@media (max-width: 640px)`: added `gap: 8px` on `#navbar`, `flex: 1; min-width: 0; overflow: hidden;` on `.nav-brand`, ellipsis truncation on `.nav-brand .name`, and compact `#soundToggleBtn` (`padding: 0 10px; font-size: 0.75rem;` at `<= 480px`).
+  - Reduced mobile Quick View top gap (`body.quick-view .portfolio-main { padding-top: 4.5rem; }`, `body.quick-view .hero.station { padding-top: 1.5rem; }`).

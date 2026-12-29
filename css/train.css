@@ -1015,9 +1015,23 @@ html[data-theme="dark"] body.quick-view .about-copy{
 @media (max-width:640px){
   #navbar{
     padding:10px 4vw;
+    gap:8px;
+  }
+  .nav-brand{
+    flex:1;
+    min-width:0;
+    overflow:hidden;
+  }
+  .nav-brand > span:last-child{
+    min-width:0;
+    overflow:hidden;
   }
   .nav-brand .name{
-    font-size:0.86rem;
+    display:block;
+    font-size:0.88rem;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
   }
   .nav-right{
     gap:0.4rem;
@@ -1027,8 +1041,18 @@ html[data-theme="dark"] body.quick-view .about-copy{
     gap:0.4rem;
   }
   .nav-pill-btn{
-    padding:0 0.65rem;
+    padding:0 10px;
     font-size:0.76rem;
+  }
+  body.quick-view .portfolio-main{
+    padding-top:4.5rem;
+  }
+  body.quick-view .station{
+    margin-top:0.75rem;
+    margin-bottom:1.25rem;
+  }
+  body.quick-view .hero.station{
+    padding-top:1.5rem;
   }
   .circular-landing{
     min-height:100dvh;
@@ -1242,9 +1266,19 @@ html[data-theme="dark"] body.quick-view .about-copy{
   }
 }
 
+@media (max-width:480px){
+  #soundToggleBtn{
+    padding:0 10px;
+    font-size:0.75rem;
+  }
+}
+
 @media (max-width:420px){
   .nav-brand .role{
     display:none;
+  }
+  .nav-brand .name{
+    font-size:0.82rem;
   }
 }
 
