@@ -1,55 +1,54 @@
-# Personal Portfolio Website
+# Subhadeep Chakraborty — Interactive Railway Portfolio ("Subhadeep Chakraborty Express")
 
-A clean, responsive, and performance-optimized personal portfolio website to showcase my skills, projects, and milestones as a software developer.
+A responsive, zero-dependency Full-Stack & Applied AI developer portfolio built with vanilla HTML5, CSS3, and JavaScript.
 
-🔗 **[View Live Site](https://portfolio-taupe-nine-72.vercel.app)**
+🔗 **[Live Demo](https://subhadeep-c2005.github.io/Portfolio/)**
 
-## ✨ Features
+## Key Features
 
-* **Dark/Light Mode Toggle:** Seamless theme switching utilizing CSS variables (`:root` and `[data-theme="dark"]`), persisted in `localStorage`.
-* **Fully Responsive:** Fluid typography and layout using CSS Grid and Flexbox to ensure the UI looks great on mobile, tablet, and desktop.
-* **Zero Dependencies:** Built entirely with Vanilla HTML, CSS, and JavaScript for fast load times.
-* **Interactive UI:** Includes scroll-reveal animations, a sticky navigation bar, and hover states for project cards.
-* **One-Click Copy:** Built-in clipboard functionality for easy email contact.
+- **Welcome Intro Screen:** Full-screen boarding overlay featuring an ambient welcome video (`assets/welcome_video.mp4`), `Sound: Off / On` toggle, quick contact links, and explicit `Board the Express →` / `Skip intro` controls.
+- **Interactive 6-Station Circular Route (Desktop):**
+  - `01 Home Terminal` · `02 About Junction` · `03 Skills Depot` · `04 Experience Bay` · `05 Projects Hub` · `06 Contact Terminus`
+  - Top-down express train gliding smoothly along the circular track with slide-over station detail panels.
+- **Mobile-First Vertical Railway Track (`<= 640px`):** Vertical railway track with a gliding train indicator, `44px+` touch targets, full-screen station sheets, and a sticky 3-button bottom dock.
+- **Quick View & Controls:** One-click **Quick View** for fast full-page recruiter scanning, Light/Dark theme toggle (persisted in `localStorage`), optional train ambient & station chime audio (`Sound: Off` by default), keyboard navigation (`Tab`, `Arrow` keys, `Escape`), and `prefers-reduced-motion` support.
+- **Featured Work & Resume:** Direct PDF resume download (`assets/Subhadeep_Chakraborty_-_Resume.pdf`) and featured projects including **Avaran**, **FleetEdge AI**, and **Juvo**.
 
-## 🛠️ Tech Stack
-
-* **Structure:** HTML5
-* **Styling:** CSS3 (Custom Properties, Flexbox, Grid, Media Queries)
-* **Interactivity:** Vanilla JavaScript (Intersection Observer API, DOM Manipulation)
-* **Typography:** Google Fonts (Sora, Inter, JetBrains Mono)
-* **Deployment:** Vercel
-
-## 💻 Running Locally
-
-Since this is a static website built with vanilla web technologies, running it locally requires no build step.
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Subhadeep-C2005/portfolio.git
-   ```
-2. **Navigate to the project directory:**
-   ```bash
-   cd portfolio
-   ```
-3. **Open the site:**
-   Serve the folder with a local static server (for example, VS Code "Live Server" or `python -m http.server`) and open it in your browser, or open `index.html` directly.
-
-## 📁 File Structure
+## Project Structure
 
 ```text
 .
-├── index.html                                  # Main HTML markup and section structure
+├── index.html                                  # Main portfolio markup, intro, railway stage & station sections
 ├── css/
-│   ├── style.css                               # Theme variables, layout, and component styles
-│   └── train.css                               # Placeholder stylesheet for upcoming train UI
+│   ├── style.css                               # Base theme variables, typography, and section layouts
+│   └── train.css                               # Circular/vertical railway UI, intro overlay, modal & responsive styles
 ├── js/
-│   ├── main.js                                 # Scroll, mobile menu, theme toggle, clipboard, reveal
-│   └── train.js                                # Placeholder script for upcoming train UI
+│   ├── main.js                                 # Theme toggle (localStorage), scroll state, and clipboard copy
+│   ├── train.js                                # Circular/vertical train animation, engine tour, modal & audio
+│   └── intro.js                                # Welcome intro playback, sound toggle, and focus lock
 ├── assets/
-│   ├── profile.jpg                             # Profile photo
-│   └── Subhadeep_Chakraborty_-_Resume.pdf      # Downloadable resume PDF
-├── backup/                                     # Original single-file backup
-├── PORTFOLIO_REPORT.md                         # Portfolio audit report
-└── BUILD_NOTES.md                              # Phase-by-phase build & test notes
+│   ├── profile.png                             # Profile photo
+│   ├── Subhadeep_Chakraborty_-_Resume.pdf      # Downloadable resume PDF
+│   ├── welcome_video.mp4                       # Welcome intro video
+│   ├── background_loop.mp4                     # Ambient background video loop
+│   ├── train_ambient.wav                       # Engine ambient audio loop
+│   └── station_chime.wav                       # Station arrival chime
+├── README.md
+└── BUILD_NOTES.md
 ```
+
+## Run Locally
+
+Serve the repository with any static HTTP server:
+
+```bash
+python -m http.server 8765
+```
+
+Then open `http://127.0.0.1:8765` in your browser.
+
+## Contact
+
+- **Email:** [subadeep.c@gmail.com](mailto:subadeep.c@gmail.com)
+- **LinkedIn:** [linkedin.com/in/subhadeep-chakraborty-00a527356](https://linkedin.com/in/subhadeep-chakraborty-00a527356)
+- **GitHub:** [github.com/Subhadeep-C2005](https://github.com/Subhadeep-C2005)
