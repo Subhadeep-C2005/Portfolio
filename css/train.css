@@ -986,16 +986,11 @@ html[data-theme="dark"] body.quick-view .about-copy{
   }
 }
 
-/* ---------- MOBILE (<= 640px): VERTICAL EXPRESS ROUTE & JURY UX ---------- */
-@media (max-width:640px){
-  body:not(.quick-view) #navbar{
-    padding:10px 4vw;
-  }
-  .nav-brand .name{
-    font-size:0.86rem;
-  }
-  .nav-right{
-    gap:0.4rem;
+/* ---------- TABLET & MOBILE NAVBAR (<= 900px) ---------- */
+@media (max-width:900px){
+  body.quick-view .quick-only,
+  .header-quick-btn{
+    display:none !important;
   }
   .nav-right .nav-links{
     position:static;
@@ -1006,10 +1001,30 @@ html[data-theme="dark"] body.quick-view .about-copy{
     border-left:none;
     padding:0;
     transform:none;
-    gap:0.4rem;
+    gap:0.45rem;
   }
-  .header-quick-btn{
-    display:none !important;
+  .nav-brand .name,
+  .nav-brand .role{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+}
+
+/* ---------- MOBILE (<= 640px): VERTICAL EXPRESS ROUTE & JURY UX ---------- */
+@media (max-width:640px){
+  #navbar{
+    padding:10px 4vw;
+  }
+  .nav-brand .name{
+    font-size:0.86rem;
+  }
+  .nav-right{
+    gap:0.4rem;
+    flex-shrink:0;
+  }
+  .nav-right .nav-links{
+    gap:0.4rem;
   }
   .nav-pill-btn{
     padding:0 0.65rem;

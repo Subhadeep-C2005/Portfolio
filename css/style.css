@@ -70,7 +70,7 @@ nav.scrolled{
   box-shadow:0 2px 16px rgba(17,24,39,0.05);
   padding:13px 8vw;
 }
-.nav-brand{ display:flex; align-items:center; gap:11px; }
+.nav-brand{ display:flex; align-items:center; gap:11px; flex-shrink:1; min-width:0; }
 .nav-brand .chip{
   width:34px; height:34px; border-radius:9px;
   background:linear-gradient(135deg, var(--accent), var(--accent-2));

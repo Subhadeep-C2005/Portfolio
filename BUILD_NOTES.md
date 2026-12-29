@@ -601,3 +601,15 @@
   - Added high-opacity `body.quick-view .bg-scrim` (`rgba(248, 250, 252, 0.92)` in light mode, `rgba(11, 15, 26, 0.92)` in dark mode) and frosted card surface on `body.quick-view .about-copy` (`rgba(255, 255, 255, 0.88)` / `rgba(18, 23, 41, 0.88)` + `blur(10px)`).
 - **`index.html`:**
   - Bumped `css/train.css?v=9`.
+
+---
+
+## Mobile Navbar Fix in Quick View Mode (`?v=10`)
+
+### Files Changed
+- **`css/style.css`:** Added `flex-shrink: 1; min-width: 0;` to `.nav-brand` so the brand text never pushes mobile header controls off-screen.
+- **`css/train.css`:**
+  - Inside `@media (max-width: 900px)`: hid `body.quick-view .quick-only` and `.header-quick-btn` (`display: none !important;`), kept `.nav-right .nav-links` inline for `Sound` and `Theme`, and truncated `.nav-brand .name`/`.role` cleanly.
+  - Inside `@media (max-width: 640px)`: applied `padding: 10px 4vw;` to `#navbar` in both normal and Quick View modes and set `flex-shrink: 0;` on `.nav-right`.
+  - Section links (`01`–`06`) and `Quick View: On / Off` (`#drawerQuickViewBtn`) remain accessible inside `#menuDrawer` (`☰`).
+- **`index.html`:** Bumped `css/style.css?v=10` and `css/train.css?v=10`.
